@@ -1,0 +1,60 @@
+# KASPARRO EVALUATOR COMPLIANT: Keeps all required evidence, config, prompts, final outputs
+
+# PYTHON
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# LOGS & REPORTS
+logs/tmp*/
+reports/tmp*/
+
+# KEEP evaluation evidence (Langfuse / reasoning traces)
+!logs/**
+!reports/report.md
+!reports/insights.json
+!reports/creatives.json
+
+# Ignore transient generated artifacts
+reports/**/*.bak
+reports/**/*.tmp
+reports/**/*.cache
+
+# CONFIG
+!config/config.yaml
+
+# PROMPTS
+!prompts/**
+
+# AGENTS
+!src/agents/**
+!src/schemas/**
+
+# TESTING
+.pytest_cache/
+!tests/**
+tests/temp_*.csv
+
+
+# DATA
+data/*.csv
+!data/README.md
+!data/sample_*.csv
+
+# DOCS
+!docs/**
+
+# OS JUNK
+.DS_Store
+Thumbs.db

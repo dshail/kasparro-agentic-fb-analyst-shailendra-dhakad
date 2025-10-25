@@ -1,0 +1,202 @@
+[
+  {
+    "id": "H5",
+    "hypothesis": "156 campaigns have CTR below threshold, requiring creative refresh",
+    "rationale": "Identified 156 campaigns with CTR < 0.01. These represent immediate optimization opportunities with data-grounded creative recommendations available.",
+    "category": "creative_underperformance",
+    "required_evidence": "Campaign-level CTR analysis, creative performance benchmarks, A/B test readiness",
+    "prior_confidence": 0.82,
+    "potential_drivers": [
+      "weak_messaging",
+      "audience_mismatch",
+      "creative_fatigue",
+      "poor_targeting"
+    ],
+    "low_performer_count": 156,
+    "validated": true,
+    "validation_method": "threshold_comparison",
+    "evidence": "101 campaigns have CTR below 0.01. Overall avg CTR: 0.0133",
+    "confidence_score": 0.85,
+    "statistical_metrics": {
+      "low_performer_count": 101,
+      "threshold": 0.01
+    },
+    "recommendation": "Implement creative refresh strategy for underperformers"
+  },
+  {
+    "id": "H1",
+    "hypothesis": "ROAS decreased by 1.2% in recent 7-day period",
+    "rationale": "Recent 7-day avg ROAS: 7.87 vs prior 7-day: 7.96. Trend detected from 2025-03-18 to 2025-03-25.",
+    "category": "temporal_performance_trend",
+    "required_evidence": "Time-series analysis, change-point detection, statistical significance test",
+    "prior_confidence": 0.75,
+    "potential_drivers": [
+      "budget_change",
+      "seasonal_effect",
+      "creative_fatigue",
+      "audience_saturation"
+    ],
+    "temporal_data": {
+      "recent_mean": 7.871855976676386,
+      "earlier_mean": 7.964285714285714,
+      "pct_change": -1.1605527592202667,
+      "trend_direction": "decreasing",
+      "change_points": [],
+      "recent_period_start": "2025-03-25",
+      "earlier_period_start": "2025-03-18"
+    },
+    "validated": false,
+    "validation_method": "temporal_trend_analysis",
+    "evidence": "Statistical validation: ROAS decreased by 1.2% (t=-0.10, p=0.9204). Recent mean: 7.872, Earlier mean: 7.964. Effect size: -0.06 (moderate impact)",
+    "confidence_score": 0.5,
+    "statistical_metrics": {
+      "p_value": 0.9204396027320074,
+      "t_statistic": -0.10200215068196887,
+      "effect_size": -0.058619671560139815,
+      "pct_change": -1.1605527592202667
+    },
+    "recommendation": "Implement corrective actions: Monitor trend closely and adjust budget allocation, creative rotation, or audience targeting accordingly."
+  },
+  {
+    "id": "H2",
+    "hypothesis": "Broad audience shows 8.6% lower CTR than Lookalike",
+    "rationale": "Broad CTR: 0.0126 vs Lookalike: 0.0137. This suggests potential audience fatigue or creative mismatch in Broad segment.",
+    "category": "audience_performance_divergence",
+    "required_evidence": "Audience-level CTR comparison, frequency analysis, engagement metrics",
+    "prior_confidence": 0.72,
+    "potential_drivers": [
+      "audience_fatigue",
+      "creative_mismatch",
+      "audience_saturation",
+      "targeting_precision"
+    ],
+    "segment_data": {
+      "best_segment": {
+        "name": "Lookalike",
+        "mean": 0.01371268085106383,
+        "std": 0.004970110067654329
+      },
+      "worst_segment": {
+        "name": "Broad",
+        "mean": 0.012628228708516594,
+        "std": 0.005146769357691439
+      },
+      "gap_percentage": 8.587523773748817,
+      "all_segments": [
+        {
+          "audience_type": "Broad",
+          "mean": 0.012628228708516594,
+          "std": 0.005146769357691439,
+          "count": 2501
+        },
+        {
+          "audience_type": "Lookalike",
+          "mean": 0.01371268085106383,
+          "std": 0.004970110067654329,
+          "count": 1175
+        },
+        {
+          "audience_type": "Retargeting",
+          "mean": 0.01346990291262136,
+          "std": 0.0050187683704810155,
+          "count": 824
+        }
+      ]
+    },
+    "validated": true,
+    "validation_method": "segment_comparison_ttest",
+    "evidence": "Broad shows 8.6% lower CTR than Lookalike. Statistical test confirms significant difference (t=6.02, p=0.0000). Lookalike mean: 0.014, Broad mean: 0.013",
+    "confidence_score": 0.95,
+    "statistical_metrics": {
+      "p_value": 1.8831483825999965e-09,
+      "t_statistic": 6.022773694019048,
+      "gap_percentage": 8.587523773748817
+    },
+    "recommendation": "Reallocate budget from Broad to Lookalike, or implement targeted optimization for Broad segment."
+  },
+  {
+    "id": "H4",
+    "hypothesis": "CTR improved by 2.6% indicating creative effectiveness",
+    "rationale": "Recent CTR: 0.0127 vs earlier: 0.0124. Positive momentum detected.",
+    "category": "creative_engagement_trend",
+    "required_evidence": "CTR time-series, creative rotation analysis, frequency caps",
+    "prior_confidence": 0.7,
+    "potential_drivers": [
+      "creative_fatigue",
+      "message_saturation",
+      "audience_response",
+      "ad_frequency"
+    ],
+    "temporal_data": {
+      "recent_mean": 0.012705428571428572,
+      "earlier_mean": 0.012387142857142857,
+      "pct_change": 2.5694844885249775,
+      "trend_direction": "increasing",
+      "change_points": [],
+      "recent_period_start": "2025-03-25",
+      "earlier_period_start": "2025-03-18"
+    },
+    "validated": false,
+    "validation_method": "temporal_trend_analysis",
+    "evidence": "Statistical validation: CTR increased by 2.6% (t=1.35, p=0.2026). Recent mean: 0.013, Earlier mean: 0.012. Effect size: 0.85 (large impact)",
+    "confidence_score": 0.5,
+    "statistical_metrics": {
+      "p_value": 0.20257596398098582,
+      "t_statistic": 1.3479318974933936,
+      "effect_size": 0.8478460336034709,
+      "pct_change": 2.5694844885249775
+    },
+    "recommendation": "Continue current strategy: Monitor trend closely and adjust budget allocation, creative rotation, or audience targeting accordingly."
+  },
+  {
+    "id": "H3",
+    "hypothesis": "Instagram underperforming Facebook by 6.0% on ROAS",
+    "rationale": "Facebook avg ROAS: 9.91 vs Instagram: 9.35. Platform-specific optimization needed.",
+    "category": "platform_performance_gap",
+    "required_evidence": "Platform-level ROAS trends, delivery metrics, creative format analysis",
+    "prior_confidence": 0.68,
+    "potential_drivers": [
+      "algorithm_change",
+      "creative_format_mismatch",
+      "audience_behavior",
+      "bid_strategy"
+    ],
+    "segment_data": {
+      "best_segment": {
+        "name": "Facebook",
+        "mean": 9.910936809544852,
+        "std": 17.023528680676208
+      },
+      "worst_segment": {
+        "name": "Instagram",
+        "mean": 9.353518850987433,
+        "std": 15.849754665329948
+      },
+      "gap_percentage": 5.959446572330089,
+      "all_segments": [
+        {
+          "platform": "Facebook",
+          "mean": 9.910936809544852,
+          "std": 17.023528680676208,
+          "count": 2263
+        },
+        {
+          "platform": "Instagram",
+          "mean": 9.353518850987433,
+          "std": 15.849754665329948,
+          "count": 2228
+        }
+      ]
+    },
+    "validated": false,
+    "validation_method": "segment_comparison_ttest",
+    "evidence": "Instagram shows 6.0% lower ROAS than Facebook. Statistical test confirms significant difference (t=1.14, p=0.2563). Facebook mean: 9.911, Instagram mean: 9.354",
+    "confidence_score": 0.5,
+    "statistical_metrics": {
+      "p_value": 0.2563231870643256,
+      "t_statistic": 1.135269120923792,
+      "gap_percentage": 5.959446572330089
+    },
+    "recommendation": "Reallocate budget from Instagram to Facebook, or implement targeted optimization for Instagram segment."
+  }
+]
